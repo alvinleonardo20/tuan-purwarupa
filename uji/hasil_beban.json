@@ -1,0 +1,8 @@
+{
+ "durasi_katalog_menit": 8.96,
+ "hash_katalog": 223136,
+ "hash_per_menit": 24901,
+ "ms_per_kueri_median": 68.6,
+ "ms_per_kueri_p95": 90.5,
+ "detik_indeks_termasuk_dekode": 3.6
+}
